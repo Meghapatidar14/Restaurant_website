@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<head>
+    <title>Reservations | Saffron Table</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Saffron <span>Table</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="ordering.html">Order</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="location_and_timing.html">Location</a>
+        <a href="contact_and_onlinebooking.html">Contact</a>
+        <a href="about_us.html">About</a>
+    </nav>
+</header>
+
+<div class="page-heading">
+    <h1>Reserve Your Table</h1>
+    <p>Make your special moments even more memorable.</p>
+</div>
+
+<section>
+
+    <div class="form-container">
+
+        <h2>Reservation Form</h2>
+
+        <form onsubmit="alert('Thank you! This is a demo reservation request.'); return false;">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Contact Number</label>
+                <input type="tel" id="phone" placeholder="Enter your number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Reservation Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="time">Reservation Time</label>
+                <input type="time" id="time" required>
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" required>
+                    <option value="">Select guests</option>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4 People</option>
+                    <option>5 People</option>
+                    <option>6 People</option>
+                    <option>7 or More</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="occasion">Occasion</label>
+                <select id="occasion">
+                    <option>Regular Dining</option>
+                    <option>Birthday Celebration</option>
+                    <option>Anniversary</option>
+                    <option>Family Gathering</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Special Requests</label>
+                <textarea id="message" placeholder="Any special arrangements?"></textarea>
+            </div>
+
+            <button type="submit" class="btn">Book a Table</button>
+
+        </form>
+
+        <p class="section-text">
+            We look forward to welcoming you!
+            This form is a frontend demonstration, not a confirmed booking.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <h3>Saffron Table</h3>
+    <p>Good food. Better memories.</p>
+    <p>© 2026 Saffron Table</p>
+</footer>
+
+</body>
+</html>

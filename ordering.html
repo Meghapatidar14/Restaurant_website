@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<head>
+    <title>Order Online | Saffron Table</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Saffron <span>Table</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="ordering.html">Order</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="location_and_timing.html">Location</a>
+        <a href="contact_and_onlinebooking.html">Contact</a>
+        <a href="about_us.html">About</a>
+    </nav>
+</header>
+
+<div class="page-heading">
+    <h1>Order Online</h1>
+    <p>Your favourite food, just a few clicks away.</p>
+</div>
+
+<section>
+
+<div class="cards">
+
+        <div class="card">
+            <img src="food_image.jpg" alt="Indian curry">
+           
+        </div>
+
+        <div class="card">
+            <img src="food_image2.jpg" alt="Restaurant interior">
+           
+        </div>
+
+        <div class="card">
+            <img src="food_image3.jpg" alt="Delicious dessert">
+            
+        </div>
+    </div>
+
+
+
+
+
+    <div class="form-container">
+
+        <h2>Place Your Order</h2>
+
+        <form onsubmit="alert('Thank you! This is a demo order form.'); return false;">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Mobile Number</label>
+                <input type="tel" id="phone" placeholder="Enter mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="food">Select Your Food</label>
+                <select id="food" required>
+                    <option value="">Choose a dish</option>
+                    <option>Paneer Tikka</option>
+                    <option>Veg Seekh Kebab</option>
+                    <option>Paneer Butter Masala</option>
+                    <option>Dal Makhani</option>
+                    <option>Shahi Paneer</option>
+                    <option>Veg Biryani</option>
+                    <option>Butter Naan</option>
+                    <option>Gulab Jamun</option>
+                    <option>Rasmalai</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" min="1" max="20" value="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Delivery Address</label>
+                <textarea id="address" placeholder="Enter your complete address" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="payment">Payment Method</label>
+                <select id="payment" required>
+                    <option value="">Select payment method</option>
+                    <option>Cash on Delivery</option>
+                    <option>UPI</option>
+                    <option>Card</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="instructions">Special Instructions</label>
+                <textarea id="instructions" placeholder="Any special food preferences?"></textarea>
+            </div>
+
+            <button type="submit" class="btn">Place Order</button>
+
+        </form>
+
+        <p class="section-text">
+            Thank you for choosing Saffron Table!
+            This is a demonstration form and does not process real orders.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <h3>Saffron Table</h3>
+    <p>"A little taste of happiness."</p>
+    <p>© 2026 Saffron Table</p>
+</footer>
+
+</body>
+</html>
